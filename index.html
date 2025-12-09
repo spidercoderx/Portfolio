@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Suyash Jain — Web Developer · Freelancer · Full Stack Java</title>
+  <meta name="description" content="Suyash Jain — Web Developer, Freelancer, Video Editor & Full Stack Java Developer. MediTrack, 300+ DSA solved. Bhopal, India." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+
+  <!-- top controls: theme + cursor mode -->
+  <div class="top-controls" aria-hidden="false">
+    <div class="control-item">
+      <label for="themeToggle">Theme</label>
+      <button id="themeToggle" class="small-toggle">Dark</button>
+    </div>
+    <div class="control-item">
+      <label for="cursorSelect">Cursor mode</label>
+      <select id="cursorSelect" class="cursor-select">
+        <option value="futuristic">Futuristic</option>
+        <option value="minimal">Minimal</option>
+        <option value="normal">Normal + Ripple</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- custom cursors -->
+  <div id="futuristicCursor" class="cursor cursor-futuristic" aria-hidden="true"></div>
+  <div id="minimalCursor" class="cursor cursor-minimal" aria-hidden="true"></div>
+
+  <!-- particles canvas -->
+  <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- left social -->
+  <aside class="social-left">
+    <a id="lnkLinkedIn" href="#" target="_blank" rel="noopener">ln</a>
+    <a id="lnkGithub" href="#" target="_blank" rel="noopener">git</a>
+  </aside>
+
+  <!-- header -->
+  <header class="site-header container">
+    <a class="brand" href="#home">Suyash <span>Jain</span></a>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#profiles">Profiles</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn-ghost hire" href="#contact">Hire Me</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="menu">☰</button>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="hero container">
+    <div class="hero-left">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1 class="hero-title">Suyash <span class="accent">Jain</span></h1>
+      <p class="hero-sub">Web Developer · Freelancer · Video Editor · Full Stack Java Developer</p>
+      <p class="lead">
+        Motivated software engineering graduate with strong Java skills and a passion for backend development.
+        Skilled in writing efficient, maintainable code and resolving complex issues. I build robust backends,
+        modern front-ends, and automation tools.
+      </p>
+
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-outline" href="Suyash-Jain-CV.pdf" download>Download CV</a>
+      </div>
+
+      <ul class="quick-stats" aria-hidden="false">
+        <li><strong>300+</strong><span>DSA solved</span></li>
+        <li><strong>CodeChef</strong><span>5★</span></li>
+        <li><strong>GfG</strong><span>contest streak</span></li>
+      </ul>
+    </div>
+
+    <aside class="hero-right card tilt" data-tilt>
+      <div class="img-wrap">
+        <img src="image/hero-graphic.png" alt="Abstract hero graphic">
+      </div>
+      <div class="card-body">
+        <h4>Freelance Services</h4>
+        <ul class="services">
+          <li>Backend APIs (Java, Spring Boot)</li>
+          <li>Full-stack web apps (MERN, Next.js)</li>
+          <li>UI/UX & Graphic Design</li>
+          <li>Video Editing & Content Automation</li>
+        </ul>
+        <a class="btn btn-primary small" href="#contact">Hire Me</a>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ABOUT -->
+  <section id="about" class="section container">
+    <div class="about-grid">
+      <div class="about-left">
+        <h2>About — Suyash Jain</h2>
+        <p><strong>Location:</strong> Bhopal, Madhya Pradesh</p>
+        <p>
+          I am a motivated software engineering graduate with strong Java skills and a passion for backend development.
+          As a freelancer and developer, I combine backend engineering (Java, JDBC, Spring Boot, MySQL)
+          with modern front-end skills (React, Next.js), UI/UX sensibility and video editing to deliver polished, production-ready products.
+        </p>
+        <p><strong>Objective:</strong> Build efficient, maintainable systems and provide end-to-end freelance services — from architecture to UI and deployment.</p>
+      </div>
+
+      <div class="about-right card">
+        <h4>Education & Details</h4>
+        <p><strong>B.Tech — Computer Science Engineering</strong><br>Technocrats Institute of Technology & Science, Bhopal — CGPA 7.80 (2021–2025)</p>
+        <p>MP Board 12th — 86.4% · MP Board 10th — 87.0%</p>
+        <p><strong>Phone:</strong> +91-9479796969</p>
+        <p><strong>Email:</strong> <a href="mailto:suyashjain2202@gmail.com">suyashjain2202@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt container">
+    <h2>Skills & Tools</h2>
+    <div class="skills-grid">
+      <div class="skill card">HTML</div>
+      <div class="skill card">CSS</div>
+      <div class="skill card">JavaScript</div>
+      <div class="skill card">Java</div>
+      <div class="skill card">MERN</div>
+      <div class="skill card">React</div>
+      <div class="skill card">Next.js</div>
+      <div class="skill card">Python</div>
+      <div class="skill card">Firebase</div>
+      <div class="skill card">UI/UX</div>
+      <div class="skill card">Graphic Design</div>
+      <div class="skill card">Editing</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section container">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+
+      <!-- MediTrack -->
+      <article class="project card tilt" data-tilt>
+        <img src="image/wave.jpeg" alt="MediTrack">
+        <div class="project-body">
+          <h3>MediTrack — Medical Management System</h3>
+          <p class="muted">Java · Servlets · JDBC · MySQL · MVC · 2025</p>
+          <ul>
+            <li>Secure admin functionalities and role-based flows</li>
+            <li>CRUD for medicines, patients and staff</li>
+            <li>Billing & invoice generation; sales & inventory reports</li>
+            <li>MySQL schema design & JDBC integration</li>
+          </ul>
+          <div class="project-cta">
+            <a class="btn btn-outline small" href="#" target="_blank">Repo</a>
+            <a class="btn btn-primary small" href="#" target="_blank">Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- AutoFlow (suggested) -->
+      <article class="project card tilt" data-tilt>
+        <img src="image/auto.jpeg" alt="AutoFlow">
+        <div class="project-body">
+          <h3>AutoFlow — Content Automation & CMS</h3>
+          <p class="muted">MERN · Python · Firebase · 2025 (template)</p>
+          <p>AutoFlow is a content automation and publishing starter kit for creators — scheduling, auto-post and analytics (placeholder — customize).</p>
+          <div class="project-cta">
+            <a class="btn btn-outline small" href="#" target="_blank">Repo</a>
+            <a class="btn btn-primary small" href="#" target="_blank">Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Placeholder -->
+      <article class="project card placeholder">
+        <div class="project-body">
+          <h3>Your Next Project</h3>
+          <p class="muted">Edit this placeholder to add more projects (title, tech, description, repo & demo).</p>
+          <div class="project-cta">
+            <a class="btn btn-outline small" href="#">Edit</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PROFILES -->
+  <section id="profiles" class="section alt container">
+    <h2>Coding Profiles</h2>
+    <div class="profiles-row">
+      <div class="profile card">
+        <h4>LeetCode</h4>
+        <p>Username: <strong>suyash_jain</strong><br>Solved: 300+ · Streak: Sep 2025–Oct 2025</p>
+      </div>
+      <div class="profile card">
+        <h4>CodeChef</h4>
+        <p>Username: <strong>Suyashajk11b</strong><br>Rating: 5★ Performance</p>
+      </div>
+      <div class="profile card">
+        <h4>GeeksforGeeks</h4>
+        <p>Username: <strong>Suyash-jain</strong><br>Contest: 1 streak</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section container">
+    <h2>Contact & Hire</h2>
+    <div class="contact-grid">
+      <div class="contact-card card">
+        <p><strong>Email:</strong> <!--<a href="mailto:suyashjain2202@gmail.com">-->suyashjain2202@gmail.com</a></p>
+        <p><strong>Phone:</strong> <!--<a href="tel:+919479796969">-->+91-9479796969</a></p>
+        <p><strong>Location:</strong> Bhopal, Madhya Pradesh</p>
+        <div class="badges">
+          <span class="badge">Freelancer</span>
+          <span class="badge">Full Stack Java</span>
+        </div>
+        <a class="btn btn-primary" href="mailto:suyashjain2202@gmail.com?subject=Freelance%20Project">Email Me</a>
+      </div>
+
+      <!-- FIXED CONTACT FORM LAYOUT (clean & accessible) -->
+      <form id="contactForm" class="contact-form card" onsubmit="return false;">
+        <label><span>Name</span><input id="cname" type="text" required placeholder="Your name"></label>
+        <label><span>Email</span><input id="cemail" type="email" required placeholder="you@example.com"></label>
+        <label><span>Message</span><textarea id="cmsg" rows="6" required placeholder="Project brief..."></textarea></label>
+
+        <div class="form-actions">
+          <button id="sendBtn" class="btn btn-primary small">Send Message</button>
+          <button id="resetBtn" type="button" class="btn btn-outline small">Reset</button>
+        </div>
+
+        <p class="muted small">This uses mailto fallback. For production use a backend endpoint.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> Suyash Jain — Web Developer · Freelancer · Full Stack Java</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
